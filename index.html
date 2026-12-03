@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Language Learning</h1>
+        <div class="learning">
+            <fieldset class="difficulty">
+                <legend>Рівень складності</legend>
+                <label><input type="radio" name="difficulty" value="beginner" checked> Початковий</label>
+                <label><input type="radio" name="difficulty" value="intermediate"> Середній</label>
+                <label><input type="radio" name="difficulty" value="advanced"> Високий</label>
+            </fieldset>
+            <section class="exercise">
+                <button id="card" type="button"></button>
+                <div class="navigation">
+                    <button id="prev" type="button" aria-label="Попереднє слово">←</button>
+                    <span id="step">1/10</span>
+                    <button id="next" type="button" aria-label="Наступне слово">→</button>
+                </div>
+                <input id="answer" type="text" maxlength="50" aria-label="Переклад" placeholder="Введіть переклад">
+                <p id="message" aria-live="polite"></p>
+                <h2>Статистика</h2>
+                <div class="statistics">
+                    <div class="correct">Вірно<br><span id="correct">0</span></div>
+                    <div class="wrong">Невірно<br><span id="wrong">0</span></div>
+                </div>
+                <button id="result" type="button" disabled>Результат</button>
+            </section>
+        </div>
+    </main>
+    <div id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <h2 id="modalTitle" tabindex="-1">Результат навчання</h2>
+            <p id="level"></p>
+            <p id="summaryWrong"></p>
+            <button id="restart" type="button">Почати спочатку</button>
+            <div class="new-difficulty">
+                <label for="newDifficulty">Рівень складності</label>
+                <select id="newDifficulty">
+                    <option value="beginner">Початковий</option>
+                    <option value="intermediate">Середній</option>
+                    <option value="advanced">Високий</option>
+                </select>
+                <button id="changeDifficulty" type="button">Почати з обраним рівнем</button>
+            </div>
+            <button id="close" type="button">Закрити</button>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,192 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 620px;
+    margin: 30px auto;
+}
+
+.learning {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.difficulty {
+    flex: 0 0 155px;
+    border: none;
+    padding: 15px 0;
+    margin: 0;
+    min-width: 0;
+    text-align: left;
+}
+
+.difficulty legend {
+    font-weight: bold;
+    padding: 0;
+}
+
+.difficulty label {
+    display: block;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+.exercise {
+    flex: 1;
+    min-width: 0;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+#card {
+    width: 100%;
+    height: 200px;
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px lightgray;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 10px 0;
+}
+
+.navigation button {
+    background-color: white;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#step {
+    font-weight: bold;
+}
+
+#answer {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid steelblue;
+    font-size: 16px;
+}
+
+#message {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+h2 {
+    color: blue;
+    font-size: 20px;
+}
+
+.statistics {
+    display: flex;
+    justify-content: space-around;
+    font-weight: bold;
+}
+
+.correct {
+    color: green;
+}
+
+.wrong {
+    color: red;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+#result {
+    margin-top: 20px;
+}
+
+#modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    overflow: auto;
+}
+
+.modal-content {
+    background-color: white;
+    max-width: 350px;
+    margin: 100px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.modal-content button {
+    margin: 5px;
+}
+
+@media (max-width: 600px) {
+    .learning {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .difficulty {
+        flex: auto;
+        padding: 5px 0;
+    }
+
+    .difficulty label {
+        display: inline-block;
+        margin: 5px 8px 5px 0;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    #card {
+        height: 150px;
+        font-size: 20px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+}
+.new-difficulty {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.new-difficulty select {
+    padding: 8px;
+    font-size: 16px;
+}
